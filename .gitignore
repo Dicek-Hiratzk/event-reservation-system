@@ -1,0 +1,50 @@
+# ===== 秘密情報 =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Go =====
+# ビルド成果物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+# テスト・カバレッジ・プロファイル
+*.test
+*.out
+*.prof
+coverage.*
+# 依存パッケージのコピー
+vendor/
+
+# ===== Docker =====
+# 個人環境用の上書き設定
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+# ===== エディタ =====
+# VS Code
+.vscode/
+*.code-workspace
+# JetBrains（GoLand、IntelliJ IDEA など）
+.idea/
+*.iml
+
+# ===== OS =====
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
